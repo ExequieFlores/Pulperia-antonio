@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre Nosotros - Pulpería Antonio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    .logo {
+      max-width: 200px;
+      height: auto;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      background: #a80505;
+      padding: 0;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      margin: 0;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .menu a:hover {
+      background-color: #3498db;
+    }
+
+    .menu a.active {
+      background-color: #e74c3c;
+    }
+
+    #sobre-nosotros {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    #sobre-nosotros h2 {
+      color: #a80505;
+      font-size: 2.2rem;
+      margin-bottom: 25px;
+      text-align: center;
+      padding-bottom: 10px;
+      border-bottom: 2px solid #f1c40f;
+    }
+
+    #sobre-nosotros p {
+      margin-bottom: 20px;
+      font-size: 1.1rem;
+      text-align: justify;
+      line-height: 1.8;
+    }
+
+    #sobre-nosotros strong {
+      color: #e74c3c;
+    }
+
+    #sobre-nosotros em {
+      color: #3498db;
+      font-style: italic;
+    }
+
+    footer {
+      background: #502c2c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .menu {
+        flex-wrap: wrap;
+      }
+      
+      .menu a {
+        padding: 12px 15px;
+      }
+      
+      #sobre-nosotros h2 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="pulperia.html">
+      <img src="logo.jpg" alt="Logo Pulpería Antonio" class="logo">
+    </a>
+  </header>
+
+  <nav class="menu">
+    <a href="pulperia.html">Inicio</a>
+    <a href="compra.html">Ofertas</a>
+    <a href="mis-pedidos.html">Mis pedidos</a>
+    <a href="sobre-nosotros.html" class="active">Sobre Nosotros</a>
+    <a href="formulario.php">Compra aqui</a>
+  </nav>
+
+  <section id="sobre-nosotros">
+    <h2>Nuestra Historia</h2>
+    <p>
+      Pulpería Antonio fue fundada en 2013 por los señores <strong>Teófilo Exequiel Flores</strong> y 
+      <strong>Lilian María Bustillo</strong>. Desde sus inicios, ha sido un punto de encuentro para la comunidad,
+      guiado por los valores del <em>esfuerzo, honestidad y compromiso</em> con sus vecinos.
+    </p>
+
+    <p>
+      Ubicada en el barrio Valle, a dos cuadras al sur de la cooperativa Guadalupe, ofrece productos básicos
+      como café, huevos, leche, arroz, frijol, cerveza y más.  
+      Nuestro objetivo es servir con calidad, cercanía y confianza.
+    </p>
+  </section>
+
+  <footer>
+    © 2025 Pulpería Antonio - Todos los derechos reservados
+  </footer>
+
+</body>
+</html>

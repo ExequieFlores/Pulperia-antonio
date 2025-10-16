@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ofertas - Pulpería Antonio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            display: grid;
+            grid-template-rows: auto auto auto 1fr;
+            min-height: 100vh;
+        }
+
+        .anuncio {
+            background: linear-gradient(90deg, #ff0000, #ff8800);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            border-bottom: 1px solid #eaeaea;
+        }
+
+        header img {
+            max-width: 200px;
+            height: auto;
+            margin-bottom: 10px;
+        }
+
+        h3 {
+            color: #7f8c8d;
+            font-weight: 500;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: center;
+            background: #a80505;
+            padding: 0;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            margin: 0;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .menu a:hover {
+            background-color: #3498db;
+        }
+
+        .menu a.active {
+            background-color: #e74c3c;
+        }
+
+        .container {
+            padding: 25px;
+        }
+
+        .banner {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .banner h2 {
+            text-align: center;
+            margin-bottom: 25px;
+            color: white;
+            font-size: 2.2rem;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        #productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 25px;
+            justify-items: center;
+        }
+
+        .producto {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            width: 100%;
+            max-width: 250px;
+            border: 1px solid #eaeaea;
+        }
+
+        .producto:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        .producto-info h3 {
+            color: #2c3e50;
+            font-size: 1.2rem;
+            margin: 10px 0;
+            font-weight: 600;
+        }
+
+        .antes {
+            color: #95a5a6;
+            font-size: 0.95em;
+            margin-bottom: 5px;
+        }
+
+        .precio {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.4rem;
+            margin: 10px 0;
+        }
+
+        @media (max-width: 768px) {
+            #productos {
+                grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            }
+            
+            .menu {
+                flex-wrap: wrap;
+            }
+            
+            .menu a {
+                padding: 12px 15px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            #productos {
+                grid-template-columns: 1fr;
+            }
+            
+            .banner h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="anuncio">
+        <span id="texto-animado">🔥 La rifa de la Ford Scape Negro 🔥</span>
+    </div>
+
+    <script>
+    const mensajes = [
+        "🔥 La rifa de la Ford Scape Negra 🔥",
+        "🎉 Por tu compra de más de 100 lempiras 🎉",
+        "🎉 ¡Participa y gana YA! 🎉"
+    ];
+
+    let index = 0;
+    setInterval(() => {
+        const span = document.getElementById('texto-animado');
+        span.textContent = mensajes[index];
+        index = (index + 1) % mensajes.length;
+    }, 4000);
+    </script>
+</header>
+
+<header>
+    <img src="logo.jpg" alt="Logo Pulpería Antonio">
+    <h3>Lista de pedidos recientes</h3>
+</header>
+
+<nav class="menu">
+    <a href="pulperia.html">Inicio</a>
+    <a href="compra.html" class="active">Ofertas</a>
+    <a href="mis-pedidos.html">Mis pedidos</a>
+    <a href="sobre-nosotros.html">Sobre Nosotros</a>
+    <a href="formulario.php">Compra aqui</a>
+</nav>
+
+<div class="container">
+    <section id="inicio" class="banner">
+        <h2>Nuestras Ofertas</h2>
+        <section id="productos">
+
+            <div class="producto">
+                <img src="zambo pincate.webp" alt="Zambo Picante">
+                <div class="producto-info">
+                    <h3>Zambo Picante</h3>
+                    <div class="antes"><s>L.7</s></div>
+                    <div class="precio">L.6</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="descargar (3).jpg" alt="Jugo Sula 1 litro">
+                <div class="producto-info">
+                    <h3>1 litro Jugo Sula</h3>
+                    <div class="antes"><s>L.30</s></div>
+                    <div class="precio">L.25</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="descargar (5).jpg" alt="Cigarro Modern">
+                <div class="producto-info">
+                    <h3>Cigarro Modern</h3>
+                    <div class="antes"><s>L.30</s></div>
+                    <div class="precio">L.20</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="descargar (4).jpg" alt="Pinguino">
+                <div class="producto-info">
+                    <h3>Pinguino</h3>
+                    <div class="antes"><s>L.30</s></div>
+                    <div class="precio">L.20</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="zambo ceviche.jpg" alt="Zambo seviche">
+                <div class="producto-info">
+                    <h3>Zambo seviche</h3>
+                    <div class="antes"><s>L.8</s></div>
+                    <div class="precio">L.6</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="litro.jpg" alt="3 litro Jugo Sula">
+                <div class="producto-info">
+                    <h3>3 litro Jugo Sula</h3>
+                    <div class="antes"><s>L.60</s></div>
+                    <div class="precio">L.50</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="pepsi.webp" alt="Pepsi 3L">
+                <div class="producto-info">
+                    <h3>Pepsi 3L</h3>
+                    <div class="antes"><s>L.75</s></div>
+                    <div class="precio">L.70</div>
+                </div>
+            </div>
+
+            <div class="producto">
+                <img src="arroz 1lb.jpg" alt="Libra de arroz">
+                <div class="producto-info">
+                    <h3>Libra de arroz</h3>
+                    <div class="antes"><s>L.15</s></div>
+                    <div class="precio">L.11</div>
+                </div>
+            </div>
+
+        </section>
+    </section>
+</div>
+
+</body>
+</html>

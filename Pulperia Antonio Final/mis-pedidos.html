@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mis Pedidos - Pulpería Antonio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .anuncio {
+      background: linear-gradient(90deg, #ff0000, #ff8800);
+      color: white;
+      text-align: center;
+      padding: 12px;
+      font-weight: bold;
+      font-size: 1.2rem;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    header {
+      background-color: white;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      border-bottom: 1px solid #eaeaea;
+    }
+
+    header img {
+      max-width: 200px;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    h3 {
+      color: #7f8c8d;
+      font-weight: 500;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      background: #a80505;
+      padding: 0;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      padding: 15px 25px;
+      margin: 0;
+      transition: all 0.3s ease;
+      font-weight: 500;
+    }
+
+    .menu a:hover {
+      background-color: #3498db;
+    }
+
+    .menu a.active {
+      background-color: #e74c3c;
+    }
+
+    main {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .pedido {
+      background: white;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      border-left: 4px solid #3498db;
+    }
+
+    .pedido h3 {
+      color: #2c3e50;
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+    }
+
+    .pedido small {
+      color: #7f8c8d;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .estado {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    .pendiente {
+      background: #fff3cd;
+      color: #856404;
+    }
+
+    .preparacion {
+      background: #d1ecf1;
+      color: #0c5460;
+    }
+
+    .listo {
+      background: #d4edda;
+      color: #155724;
+    }
+
+    .cancelado {
+      background: #f8d7da;
+      color: #721c24;
+    }
+
+    .pedido ul {
+      margin: 15px 0;
+      padding-left: 20px;
+    }
+
+    .pedido li {
+      margin-bottom: 5px;
+    }
+
+    .pedido p {
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      .menu {
+        flex-wrap: wrap;
+      }
+      
+      .menu a {
+        padding: 12px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="anuncio">
+    <span id="texto-animado">🔥 La rifa de la Ford Scape Negra 🔥</span>
+  </div>
+
+  <script>
+    const mensajes = [
+      "🔥 La rifa de la Ford Scape Negra 🔥",
+      "🎉 Por tu compra de más de 100 lempiras 🎉",
+      "🎉 ¡Participa y gana YA! 🎉"
+    ];
+
+    let index = 0;
+    setInterval(() => {
+      const span = document.getElementById('texto-animado');
+      span.textContent = mensajes[index];
+      index = (index + 1) % mensajes.length;
+    }, 4000);
+  </script>
+
+  <header>
+    <img src="logo.jpg" alt="Logo Pulpería Antonio">
+    <h3>Lista de pedidos recientes</h3>
+  </header>
+
+  <nav class="menu">
+    <a href="pulperia.html">Inicio</a>
+    <a href="compra.html">Ofertas</a>
+    <a href="mis-pedidos.html" class="active">Mis pedidos</a>
+    <a href="sobre-nosotros.html">Sobre Nosotros</a>
+    <a href="formulario.php">Compra aqui</a>
+  </nav>
+
+  <main>
+    <div class="pedido">
+      <h3>Pedido #001</h3>
+      <small>Cliente: José Sánchez · 11/09/2025 09:15</small>
+      <p class="estado pendiente">Estado: Pagado</p>
+      <ul>
+        <li>zambos cebiche (3)</li>
+        <li>1l jugo sula (2)</li>
+        <li>Sigarros modern (1)</li>
+      </ul>
+      <p><strong>Total:</strong> L.88 · <strong>Pago:</strong> Efectivo</p>
+    </div>
+
+    <div class="pedido">
+      <h3>Pedido #002</h3>
+      <small>Cliente: María López · 11/09/2025 09:42</small>
+      <p class="estado preparacion">Estado: Pagado</p>
+      <ul>
+        <li>POLLO REY (4)</li>
+        <li>POLLO REY (1)</li>
+      </ul>
+      <p><strong>Total:</strong> L.205 · <strong>Pago:</strong> Tarjeta</p>
+    </div>
+
+    <div class="pedido">
+      <h3>Pedido #003</h3>
+      <small>Cliente: Carlos López · 11/09/2025 10:03</small>
+      <p class="estado listo">Estado: Pagado</p>
+      <ul>
+        <li>Zambo picante (5)</li>
+        <li>3L Jugo sula (1)</li>
+      </ul>
+      <p><strong>Total:</strong> L.120.00 · <strong>Pago:</strong> Efectivo</p>
+    </div>
+
+    <div class="pedido">  
+      <h3>Pedido #004</h3>
+      <small>Cliente: Ana Núñez · 11/09/2025 10:20</small>
+      <p class="estado cancelado">Estado: Cancelado</p>
+      <ul>
+        <li>Pinguino (1)</li>
+      </ul>
+      <p><strong>Total:</strong> L.20 · <strong>Pago:</strong> —</p>
+    </div>
+  </main>
+
+  <footer>
+    Pulpería · Página de pedidos · Última actualización: 11/09/2025
+  </footer>
+
+</body>
+</html>
